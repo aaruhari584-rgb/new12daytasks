@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7</title>
+
+    <style>
+        .container{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card{
+            width: 250px;
+            border: 2px solid black;
+            padding: 20px;
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        @media (max-width:768px){
+            .container{
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card{
+                width: 90%;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Card 1</h2>
+            <p>This is Card 1.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card 2</h2>
+            <p>This is Card 2.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card 3</h2>
+            <p>This is Card 3.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
